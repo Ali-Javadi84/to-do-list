@@ -1,0 +1,31 @@
+.container{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    /* border: 2px solid; */
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.items{
+    width: 79%;
+    display: flex;
+    /* border: 2px solid; */
+    justify-content:space-between;
+}
+.item1,.item2{
+    height: 20px;
+    width: 100px;
+    border: 2px solid rgb(99, 98, 98);
+    border-radius: 10px;
+    background-color: rgb(242, 245, 196);
+    box-shadow: 3px 5px 1px rgba(116, 116, 116,0.5);
+    font-size: small;
+    padding-top: 3px;
+}
+.item1{
+    width: 55%;
+}
+.item2{
+    width: 30%;
+}

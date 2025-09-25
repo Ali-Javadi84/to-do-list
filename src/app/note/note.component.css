@@ -1,0 +1,61 @@
+.container{
+    height: 200px;
+    width: 40%;
+    position: absolute;
+    right: 5%;
+    bottom: 30px;
+    border: 2px solid rgb(99, 98, 98);
+    border-radius: 10px;
+    box-shadow: 3px 5px 1px rgba(116, 116, 116,0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+textarea{
+    background-color:  rgb(225, 228, 188);
+    width: 90%;
+    height: 70%;
+    font-size: 120%;
+    border: none;
+}
+textarea:focus{
+    outline: none;
+}
+.header{
+    width: 100%;
+    height: 25%;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.note{
+    border: 2px solid  rgb(99, 98, 98);
+    border-radius: 10px;
+    box-shadow: 3px 5px 1px rgba(116, 116, 116,0.5);
+    font-size:17px ;
+    padding: 0 3px;
+    background-color: rgb(180, 180, 180) ;
+    margin: 0 10px;
+}
+.btn{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    padding: 0;
+    /* border: 1px solid  rgb(99, 98, 98); */
+    box-shadow: inset 0 0 1px rgba(116, 116, 116,0.5);
+    background-color:  rgb(225, 228, 188);
+    margin: 0 5px;
+    position: relative;
+    bottom: 5px;
+    cursor: pointer;
+}
+.btn::before{
+    content: "";
+    background-size: contain;
+    background-image: url("../../../public/icons8_cancel_480px.png");
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+}
