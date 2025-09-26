@@ -51,9 +51,9 @@ export class AppComponent{
   NewFormObject!:Task;
   NewId:number=this.AllTasks[this.AllTasks.length-1]?.id+1;
   onAddToList(x:Task){
-    console.log(x)
+    // console.log(x)
     x.id=x.id||1
-    console.log(x)
+    // console.log(x)
     if(!this.AllTasks.includes(x)){
       this.AllTasks.splice(x.id-1,1,x)
     }
