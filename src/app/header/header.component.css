@@ -26,6 +26,15 @@
 .item1{
     width: 55%;
 }
+.item1>input{
+    background-color: blue;
+    width: 60%;
+    border: none;
+    background-color: rgb(242, 245, 196);
+}
+.item1>input:focus{
+    outline: none;
+}
 .item2{
     width: 30%;
 }

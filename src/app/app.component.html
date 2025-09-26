@@ -1,10 +1,17 @@
 <body>
   <div class="container">
     <div class="all-task">
-      <app-all-task></app-all-task>
+      <div class="add-new" (click)="onShowForm()"><span>ADD</span></div>
+      <app-all-task [AllTask]="AllTasks"
+      (SendDataOfText)="ChangState($event)"
+      (SendDeletOfText)="DeleteText($event)"
+      (SendDataOfText)="NewObject=$event"
+      [FormShowBool]="FormShowBoolean"
+      (SetFormShowBool)="FormShowBoolean=$event"
+      (SendForEdit)="NewObject=$event"></app-all-task>
     </div>
     <div class="header">
-      <app-header></app-header>
+      <app-header [GetTime]="NewDate"></app-header>
     </div>
     <div class="goals">
       <app-goals></app-goals>
@@ -12,5 +19,9 @@
     <div class="note">
       <app-note></app-note>
     </div>
+    <div class="form"><app-form [FormShowBool]="FormShowBoolean"
+      (SetFormShowBool)="FormShowBoolean=$event"
+      [DataToEdit]="NewObject"
+      (SetDataToEdit)="onAddToList($event)"></app-form></div>
   </div>
 </body>

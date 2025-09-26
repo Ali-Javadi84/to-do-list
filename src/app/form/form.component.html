@@ -1,0 +1,13 @@
+<div class="main" *ngIf="FormShowBool">
+    <form [formGroup]="form" (ngSubmit)="onSend()">
+        <div class="container">
+            <input type="text" placeholder=">enter your task" formControlName="text">
+            <div class="btn">
+                <button class="cancel" (click)="onCancel()">cancel</button>
+                <button type="submit" class="submit" [disabled]="form.invalid">submit</button>
+                <div class="exit" (click)="onExit()"></div>
+            </div>
+        </div>
+    </form>
+    <div class="blur"></div>
+</div>

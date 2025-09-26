@@ -54,7 +54,7 @@ textarea:focus{
 .btn::before{
     content: "";
     background-size: contain;
-    background-image: url("../../../public/icons8_cancel_480px.png");
+    background-image: url("../../../public/icons8_cancel_480px_1.png");
     width: 20px;
     height: 20px;
     display: inline-block;

@@ -2,7 +2,7 @@
 <div class="container">
     <div class="header">
         <div class="goal">GOALS</div>
-        <div class="btn"><img src="../../../public/icons8_cancel_480px.png" alt=""></div>
+        <div class="btn" (click)="Delete()"></div>
     </div>
-    <textarea class="text" placeholder=">"></textarea>
+    <textarea class="text" placeholder="> 1_" [(ngModel)]="TextOfGoal">{{TextOfGoal}}</textarea>
 </div>
